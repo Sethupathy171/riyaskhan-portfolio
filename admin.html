@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Portfolio Admin | SKIT Technologies</title><link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/admin.css"></head>
+<body><canvas id="network" aria-hidden="true"></canvas><div class="admin-wrap">
+<header class="glass topbar"><a class="brand" href="index.html"> <span class="brand-mark">◆</span> SKIT<span class="muted"> / ADMIN</span></a><div class="admin-top-actions"><a href="index.html" target="_blank" rel="noopener" class="button secondary">View portfolio ↗</a><button class="button secondary" id="logout" hidden>Sign out</button></div></header>
+<div id="notice" class="notice" role="status">Loading admin panel…</div>
+<section id="login" class="glass login-panel" hidden><div class="eyebrow"><span></span> PORTFOLIO MANAGEMENT</div><h1>Admin login</h1><p class="muted">Sign in with your approved Firebase account.</p><form id="loginForm"><label>Email<input required type="email" id="email" autocomplete="username"></label><label>Password<input required type="password" id="password" autocomplete="current-password"></label><button class="button" type="submit" id="signIn">Sign in</button></form></section>
+<div id="dashboard" class="admin-layout" hidden><aside class="glass admin-side"><h2>Manage content</h2><nav id="adminNav" aria-label="Admin sections"></nav><div class="admin-side-bottom"><small>SKIT Technologies</small><small>Portfolio CMS</small></div></aside><main class="admin-main">
+<div class="admin-heading"><div><span class="eyebrow">CONTENT MANAGER</span><h1 id="panelTitle">Dashboard</h1><p class="muted" id="panelDesc"></p></div><button class="button" id="save">Save changes ↗</button></div>
+<div id="status" class="status" role="status"></div>
+<div id="editor"></div>
+</main></div><footer><span>SKIT Technologies · Student Portfolio CMS</span><a href="index.html">Public website ↗</a></footer></div>
+<script type="module" src="assets/admin.js"></script><script src="assets/network.js" defer></script></body></html>
